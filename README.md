@@ -28,7 +28,7 @@ Writer, system architect, and educator with over a decade of experience across c
 | **Development** | Spck Editor, VS Code, Sublime Text, HTML Creator Pro (mobile app) |
 | **Organization / Documentation** | Notion, JotterPad, Ellipsus, Google Workspace |
 | **Research / Refinement** | Search Engines, Instruction-tuned LLMs, Tally |
-| **Version Control** | GitHub |
+| **Version Control** | GitHub, PrismaLex, Ellipsus |
 
 ---
 ### Projects
