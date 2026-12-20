@@ -38,7 +38,7 @@ Writer, system architect, and educator with over a decade of experience across c
 | **Public Library Collections** | Case Study | Information architecture, data management | Complete |
 | **Original Fiction Universe** | Creative / Digital Humanities | Long-form fiction, constructed language development | In Development
 | **ESL Vocabulary Flash Cards** | Educational material (Vibe-coded prototype) | English learning as a second language, androgogy | Complete
-| **PrismaLex** | Infrastructure / Case Study | Writing, learning and research workflows, local-first principles | In Development |
+| **PrismaLex** | Infrastructure / Case Study | Writing, learning and research workflows, local-first principles | Beta Launched |
 | **Larimar Cultural Archive** | Infrastructure / Case Study | Cultural preservation, open-access discovery | In Development |
 
 ### **A Note On My Process**
